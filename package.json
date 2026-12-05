@@ -1,10 +1,10 @@
 {
   "Update": false,
   "version": "v3.9.0",
-  "displayNumber": "3.9.0",
+  "displayNumber": "3.9.1",
   "brandName": "𝗟ᴀᴋɪyᴀ 𝗕ᴏᴛ",
-  "size": "0.8 MB",
-  "releaseDate": "2026-12-03",
+  "size": "200 kb",
+  "releaseDate": "2026-12-05",
   "title": "Automation Update",
   "subtitle": "වඩාත් වේගවත් Movie/TV Search, Real Group Links සහ නව Update Showcase UI",
   "image": "https://cloud.laksidu.site/stream/giHqXCN58B/Video.mp4",
@@ -13,43 +13,13 @@
   "sections": [
     {
       "title": "⚡ Basic Experience",
-      "subtitle": "නව WhatsApp Update එකට අනුව යාවත්කාලීන කර ඇත 🍃",
-      "image": "https://cloud.laksidu.site/stream/giHqXCN58B/Video.mp4",
+      "subtitle": "නව Bot Mode එකක් එක් කර ඇත🍃",
+      "image": "https://cloud.laksidu.site/stream/GoCA2j4rHh/lakiya-1796490585147.jpg",
       "items": [
-        "✅ Optimization: අනවශ්‍ය ක්‍රියාකාරකම් ඉවත් කර speed boost කරන ලදි",
-        "✅ New: අලුත් web version එක සමග යාවත්කාලීන කර ඇත",
-        "✅ Improved: New Auto Update පද්ධතිය යාවත්කාලීන කරන ලදි"
-      ]
-    },
-    {
-      "title": "🎨 Alive Design Philosophy",
-      "subtitle": "Refreshed updater interface with live version tracking and visual changelog cards",
-      "image": "https://back.asitha.top/api/nexa/download/16944/Photo_5524.jpg",
-      "items": [
-        "✅ New: Hyper-අලුත් img එක හා අපේ අලුත් New version Update එක ලබා දී ඇත",
-        "✅ New: Blue & White theme එකට අපගේ web අඩවිය යාවත්කාලීන කර ඇත",
-        "✅ Fix: Connect msg එක නොපැමිණීම සම්පූර්ණයෙන් fix කර ඇත"
-      ]
-    },
-    {
-      "title": "🎯 New Target Group Select System",
-      "subtitle": "Now Requesters can Upload to Multiple Groups with select option",
-      "image": "https://back.asitha.top/api/nexa/download/16917/Photo_5470.jpg",
-      "items": [
-        "✅ New: Movie Upload කිසිපයක් තිබේ නම් setting වල Group select එක ඇඩ් කර ඇත",
-        "✅ New: මෙය ඔබට ඕනෑ විදිහට හදාගන්න පුළුවන්",
-        "✅ New: UI එක customize කිරීමේ හැකියාවද ඇත"
-      ]
-    },
-    {
-      "title": "⏰ New Scheduler System & Setting System",
-      "subtitle": "New Scheduler System included & Manage VIP setting Group",
-      "image": "https://back.asitha.top/api/nexa/download/16916/Photo_5467.jpg",
-      "items": [
-        "✅ New: වෙනම Normal Group & VIP Group වලට setting දාන්න පුළුවන්",
-        "✅ New: Scheduler msg වල members mention කිරීමේ හැකියාව ඇත",
-        "✅ New: Premium User Auto Expire system"
+        "✅ Poll vote system එක එක් කර ඇත ✅",
+        "✅ New: අලුත් ui එක සමග යාවත්කාලීන කර ඇත"
       ]
     }
+
   ]
 }
