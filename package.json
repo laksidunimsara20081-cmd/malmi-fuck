@@ -1,11 +1,11 @@
 {
   "Update": false,
-  "version": "v3.9.1",
-  "displayNumber": "3.9.1",
+  "version": "v3.9.2",
+  "displayNumber": "3.9.2",
   "brandName": "𝗟ᴀᴋɪyᴀ 𝗕ᴏᴛ",
-  "size": "200 kb",
-  "releaseDate": "2026-12-05",
-  "title": "Automation Update",
+  "size": "20 kb",
+  "releaseDate": "2026-12-07",
+  "title": "System  Update",
   "subtitle": "වඩාත් වේගවත් Movie/TV Search, Real Group Links සහ නව Update Showcase UI",
   "image": "https://cloud.laksidu.site/stream/giHqXCN58B/Video.mp4",
   "message": "System update එකක් සිදුවෙමින් පවතී. කරුණාකර ටික වේලාවකින් නැවත උත්සාහ කරන්න.",
@@ -13,11 +13,10 @@
   "sections": [
     {
       "title": "⚡ Basic Experience",
-      "subtitle": "නව Bot Mode එකක් එක් කර ඇත🍃",
+      "subtitle": "Security Update 🍃",
       "image": "https://cloud.laksidu.site/stream/GoCA2j4rHh/lakiya-1796490585147.jpg",
       "items": [
-        "✅ Poll vote system එක එක් කර ඇත ✅",
-        "✅ New: අලුත් ui එක සමග යාවත්කාලීන කර ඇත"
+        "✅ System Delay ඇඩ් කර ඇත ✅"
       ]
     }
 
