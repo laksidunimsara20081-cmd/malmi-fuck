@@ -1,24 +1,57 @@
 {
   "Update": false,
-  "version": "v3.9.3",
-  "displayNumber": "3.9.3",
+  "version": "v3.9.4",
+  "displayNumber": "3.9.4",
   "brandName": "𝗟ᴀᴋɪyᴀ 𝗕ᴏᴛ",
-  "size": "20 kb",
-  "releaseDate": "2026-12-07",
+  "size": "60 kb",
+  "releaseDate": "2026-12-10",
   "title": "System  Update",
-  "subtitle": "වඩාත් වේගවත් Movie/TV Search, Real Group Links සහ නව Update Showcase UI",
+  "subtitle": "හැම Source එකෙන්ම Search Results, Chithrapata Source සහ Queue Manager",
   "image": "https://cloud.laksidu.site/stream/giHqXCN58B/Video.mp4",
   "message": "System update එකක් සිදුවෙමින් පවතී. කරුණාකර ටික වේලාවකින් නැවත උත්සාහ කරන්න.",
   "endTime": "2026-12-03 3:00",
   "sections": [
+    
     {
-      "title": "⚡ Basic Experience",
-      "subtitle": "Ai agent Update  🍃",
+      "title": "🔎 Smart Search",
+      "subtitle": "හැම Source එකෙන්ම Results 🍿",
+      "image": "https://cloud.laksidu.site/stream/si766qXPlN/file_00000000af10821181c49b6c37d436fb.png",
+      "items": [
+        "✅ CineSubz, SinhalaSub, CartoonsLK, VivaMax, Chithrapata සහ SinhalaCartoons සියල්ලෙන්ම Results මාරුවෙන් මාරුවට පෙන්වයි",
+        "✅ එක Source එකකට (Cartoon) Results list එක පුරවන්න බැහැ",
+        "✅ Search එකට හොඳින් ගැලපෙන Results මුලින්ම එයි",
+        "✅ සම්බන්ධයක් නැති Noise Results ස්වයංක්‍රීයව අයින් වේ",
+        "✅ Source එක අනුව Emoji වෙනස් වේ",
+        "✅ (MOVIE) වෙනුවට Site name එක පෙන්වයි"
+      ]
+    },
+    {
+      "title": "🦊 New Source",
+      "subtitle": "Chithrapata Movies 🎬",
+      "image": "https://cloud.laksidu.site/stream/si766qXPlN/file_00000000af10821181c49b6c37d436fb.png",
+      "items": [
+        "✅ Chithrapata අලුත් Movie Source එකක් ලෙස එකතු කරන ලදී",
+        "✅ Dead වූ Download link එකක් නම් අලුත් link එක ස්වයංක්‍රීයව ලබාගනී",
+        "✅ Admin Panel එකෙන් Chithrapata ON/OFF කළ හැක"
+      ]
+    },
+    {
+      "title": "🧸 Cartoon Fix",
+      "subtitle": "Size Error Fix 🛠️",
+      "image": "https://cloud.laksidu.site/stream/si766qXPlN/file_00000000af10821181c49b6c37d436fb.png",
+      "items": [
+        "✅ Cartoon & CartoonsLK Reply කරද්දී \"1.9GB ට අඩු Quality එකක් නෑ\" Error එක නිවැරදි කරන ලදී"
+      ]
+    },
+    {
+      "title": "🗂️ Queue Manager",
+      "subtitle": "Select & Remove 🗑️",
       "image": "https://cloud.laksidu.site/stream/qGCQzYdj3p/lakiya-1796667759867.jpg",
       "items": [
-        "✅ Zara Agent යාවත්කාලීන කර ඇත"
+        "✅ Queue එකේ Movies තෝරලා (Select All ද සමග) Remove කළ හැක",
+        "✅ දැන් Upload වෙමින් පවතින (Processing) එකත් නවත්වා Remove කළ හැක",
+        "✅ Remove කළ Item එක Retry වන්නේ නැත"
       ]
     }
-
   ]
 }
