@@ -1,56 +1,43 @@
 {
   "Update": false,
-  "version": "v3.9.4",
-  "displayNumber": "3.9.4",
+  "version": "v3.9.5",
+  "displayNumber": "3.9.5",
   "brandName": "𝗟ᴀᴋɪyᴀ 𝗕ᴏᴛ",
   "size": "60 kb",
-  "releaseDate": "2026-12-10",
+  "releaseDate": "2026-12-15",
   "title": "System  Update",
-  "subtitle": "හැම Source එකෙන්ම Search Results, Chithrapata Source සහ Queue Manager",
+  "subtitle": "MoviePro Send සහ Anime Send දැන් live",
   "image": "https://cloud.laksidu.site/stream/giHqXCN58B/Video.mp4",
   "message": "System update එකක් සිදුවෙමින් පවතී. කරුණාකර ටික වේලාවකින් නැවත උත්සාහ කරන්න.",
   "endTime": "2026-12-03 3:00",
   "sections": [
-    
     {
-      "title": "🔎 Smart Search",
-      "subtitle": "හැම Source එකෙන්ම Results 🍿",
+      "title": "🎬 MoviePro Send",
+      "subtitle": "Bot Premium අවශ්‍ය නැත 🔓",
       "image": "https://cloud.laksidu.site/stream/si766qXPlN/file_00000000af10821181c49b6c37d436fb.png",
       "items": [
-        "✅ CineSubz, SinhalaSub, CartoonsLK, VivaMax, Chithrapata සහ SinhalaCartoons සියල්ලෙන්ම Results මාරුවෙන් මාරුවට පෙන්වයි",
-        "✅ එක Source එකකට (Cartoon) Results list එක පුරවන්න බැහැ",
-        "✅ Search එකට හොඳින් ගැලපෙන Results මුලින්ම එයි",
-        "✅ සම්බන්ධයක් නැති Noise Results ස්වයංක්‍රීයව අයින් වේ",
-        "✅ Source එක අනුව Emoji වෙනස් වේ",
-        "✅ (MOVIE) වෙනුවට Site name එක පෙන්වයි"
+        "✅ MoviePro Send භාවිතා කිරීමට තවදුරටත් Bot Premium අවශ්‍ය නැත",
+        "✅ Search, Select, Episode Options සහ Send සියල්ලම Premium නැතුවම වැඩ කරයි",
+        "✅ Web Panel එකේ \"Bot Premium අවශ්‍යයි\" Warning Banner එක ඉවත් කරන ලදී"
       ]
     },
     {
-      "title": "🦊 New Source",
-      "subtitle": "Chithrapata Movies 🎬",
+      "title": "🍥 Anime Send",
+      "subtitle": "Bot Premium අවශ්‍ය නැත 🔓",
       "image": "https://cloud.laksidu.site/stream/si766qXPlN/file_00000000af10821181c49b6c37d436fb.png",
       "items": [
-        "✅ Chithrapata අලුත් Movie Source එකක් ලෙස එකතු කරන ලදී",
-        "✅ Dead වූ Download link එකක් නම් අලුත් link එක ස්වයංක්‍රීයව ලබාගනී",
-        "✅ Admin Panel එකෙන් Chithrapata ON/OFF කළ හැක"
+        "✅ Anime Send භාවිතා කිරීමට තවදුරටත් Bot Premium අවශ්‍ය නැත",
+        "✅ Search, Select සහ Send සියල්ලම Premium නැතුවම වැඩ කරයි",
+        "✅ Web Panel එකේ \"Bot Premium අවශ්‍යයි\" Warning Banner එක ඉවත් කරන ලදී"
       ]
     },
     {
-      "title": "🧸 Cartoon Fix",
-      "subtitle": "Size Error Fix 🛠️",
-      "image": "https://cloud.laksidu.site/stream/si766qXPlN/file_00000000af10821181c49b6c37d436fb.png",
-      "items": [
-        "✅ Cartoon & CartoonsLK Reply කරද්දී \"1.9GB ට අඩු Quality එකක් නෑ\" Error එක නිවැරදි කරන ලදී"
-      ]
-    },
-    {
-      "title": "🗂️ Queue Manager",
-      "subtitle": "Select & Remove 🗑️",
+      "title": "🔐 Security",
+      "subtitle": "Admin Verify තවමත් අවශ්‍යයි 🛡️",
       "image": "https://cloud.laksidu.site/stream/qGCQzYdj3p/lakiya-1796667759867.jpg",
       "items": [
-        "✅ Queue එකේ Movies තෝරලා (Select All ද සමග) Remove කළ හැක",
-        "✅ දැන් Upload වෙමින් පවතින (Processing) එකත් නවත්වා Remove කළ හැක",
-        "✅ Remove කළ Item එක Retry වන්නේ නැත"
+        "✅ MoviePro Send සහ Anime Send භාවිතා කිරීමට Admin Key Verify කිරීම තවමත් අවශ්‍යයි",
+        "✅ TV Show Send සහ Premium System වල වෙනසක් නැත"
       ]
     }
   ]
