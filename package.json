@@ -1,34 +1,57 @@
 {
   "Update": false,
-  "version": "v3.9.5",
-  "displayNumber": "3.9.5",
+  "version": "v3.9.6",
+  "displayNumber": "3.9.6",
   "brandName": "𝗟ᴀᴋɪyᴀ 𝗕ᴏᴛ",
   "size": "60 kb",
-  "releaseDate": "2026-12-15",
+  "releaseDate": "2026-12-17",
   "title": "System  Update",
-  "subtitle": "MoviePro Send සහ Anime Send දැන් live",
+  "subtitle": "Liquid Glass UI, LankaSubz සහ VivaMax System දැන් live",
   "image": "https://cloud.laksidu.site/stream/giHqXCN58B/Video.mp4",
   "message": "System update එකක් සිදුවෙමින් පවතී. කරුණාකර ටික වේලාවකින් නැවත උත්සාහ කරන්න.",
   "endTime": "2026-12-03 3:00",
   "sections": [
     {
-      "title": "🎬 MoviePro Send",
-      "subtitle": "Bot Premium අවශ්‍ය නැත 🔓",
+      "title": "🪟 Liquid Glass UI",
+      "subtitle": "අලුත් Design එකක් ✨",
       "image": "https://cloud.laksidu.site/stream/si766qXPlN/file_00000000af10821181c49b6c37d436fb.png",
       "items": [
-        "✅ MoviePro Send භාවිතා කිරීමට තවදුරටත් Bot Premium අවශ්‍ය නැත",
-        "✅ Search, Select, Episode Options සහ Send සියල්ලම Premium නැතුවම වැඩ කරයි",
-        "✅ Web Panel එකේ \"Bot Premium අවශ්‍යයි\" Warning Banner එක ඉවත් කරන ලදී"
+        "✅ Web Panel එකට අලුත් Liquid Glass Design එකක් එකතු කරන ලදී",
+        "✅ Glass Bottom Navigation Bar එකක් සහ සුමට Animations එකතු කරන ලදී",
+        "✅ අලුත් SVG Icons සමඟ UI එක වඩා පැහැදිලි සහ ලස්සන කරන ලදී",
+        "✅ Design වෙනස්කම් පමණයි, Bot එකේ වැඩ කරන විදිහට බලපෑමක් නැත"
       ]
     },
     {
-      "title": "🍥 Anime Send",
-      "subtitle": "Bot Premium අවශ්‍ය නැත 🔓",
+      "title": "📽️ LankaSubz",
+      "subtitle": "Sinhala Sub Movies & TV Series 🇱🇰",
       "image": "https://cloud.laksidu.site/stream/si766qXPlN/file_00000000af10821181c49b6c37d436fb.png",
       "items": [
-        "✅ Anime Send භාවිතා කිරීමට තවදුරටත් Bot Premium අවශ්‍ය නැත",
-        "✅ Search, Select සහ Send සියල්ලම Premium නැතුවම වැඩ කරයි",
-        "✅ Web Panel එකේ \"Bot Premium අවශ්‍යයි\" Warning Banner එක ඉවත් කරන ලදී"
+        "✅ LankaSubz හරහා Sinhala Sub Movies සහ TV Series Search කර ගත හැක",
+        "✅ Search, Select සහ Send සියල්ලම Bot එකෙන්ම කළ හැක",
+        "✅ දැන් Search Results වලට LankaSubz ත් ඇතුළත් වේ"
+      ]
+    },
+    {
+      "title": "🎞️ VivaMax System",
+      "subtitle": "TV Show System වගේම වෙනම Limits 📊",
+      "image": "https://cloud.laksidu.site/stream/si766qXPlN/file_00000000af10821181c49b6c37d436fb.png",
+      "items": [
+        "✅ VivaMax Movies සඳහා වෙනම Daily Limit එකක් එකතු කරන ලදී (Premium නැති අයට දවසකට 5)",
+        "✅ VivaMax Group Daily Limit එකක් එකතු කරන ලදී (Group එකට දවසකට 10)",
+        "✅ Limits Normal සහ VIP Group දෙකටම වෙන වෙනම Web Panel එකෙන් Edit කළ හැක",
+        "✅ Limit ඉවර වුණාම අදාළ Message එක ස්වයංක්‍රීයව යවයි"
+      ]
+    },
+    {
+      "title": "👑 VivaMax Premium System",
+      "subtitle": "TV Show Premium අයටත් වැඩ කරයි 💎",
+      "image": "https://cloud.laksidu.site/stream/si766qXPlN/file_00000000af10821181c49b6c37d436fb.png",
+      "items": [
+        "✅ TV Show Premium ඇති අයට VivaMax Premium ත් ස්වයංක්‍රීයව වැඩ කරයි (වෙනම Premium ගන්න අවශ්‍ය නැත)",
+        "✅ Premium Users ට Premium Limits සහ Inbox (DM) Delivery ලැබේ",
+        "✅ \"VivaMax Premium Only\" Switch එක Web Panel එකෙන් ON/OFF කළ හැක (Default: OFF)",
+        "✅ ON කළොත් Premium / Admin ට පමණක් VivaMax ගත හැක"
       ]
     },
     {
@@ -36,8 +59,8 @@
       "subtitle": "Admin Verify තවමත් අවශ්‍යයි 🛡️",
       "image": "https://cloud.laksidu.site/stream/qGCQzYdj3p/lakiya-1796667759867.jpg",
       "items": [
-        "✅ MoviePro Send සහ Anime Send භාවිතා කිරීමට Admin Key Verify කිරීම තවමත් අවශ්‍යයි",
-        "✅ TV Show Send සහ Premium System වල වෙනසක් නැත"
+        "✅ Admin Key Verify කිරීම තවමත් අවශ්‍යයි",
+        "✅ TV Show Send වල වෙනසක් නැත"
       ]
     }
   ]
