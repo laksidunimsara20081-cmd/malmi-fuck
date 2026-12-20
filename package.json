@@ -1,37 +1,26 @@
-
 {
   "Update": false,
-  "version": "v3.9.9",
-  "displayNumber": "3.9.9",
+  "version": "v3.9.9.1",
+  "displayNumber": "3.9.9.1",
   "brandName": "𝗟ᴀᴋɪyᴀ 𝗕ᴏᴛ",
-  "size": "140 kb",
+  "size": "14 kb",
   "releaseDate": "2026-12-20",
   "title": "🚨 Emergency Update",
-  "subtitle": "අනිවාර්ය System Update එකක් | Storage Cleanup Required ⚠️",
+  "subtitle": "Storage Cleanup + Encrypted Settings Backup & Restore ⚠️",
   "image": "https://cloud.laksidu.site/stream/giHqXCN58B/Video.mp4",
-  "message": "🚨 Emergency Update එකක් නිකුත් කර ඇත! කරුණාකර Bot එක අනිවාර්යයෙන්ම Update කරගන්න. Update කිරීමෙන් පසු Home එකේ ඇති Storage Cleanup Button එක ඔබා Storage Cleanup එක සිදු කරගන්න. මෙය අත්‍යවශ්‍ය පියවරකි. ⚠️",
+  "message": "🚨 Emergency Update එකක් නිකුත් කර ඇත! කරුණාකර Bot එක අනිවාර්යයෙන්ම Update කරගන්න. Update කිරීමෙන් පසු Home එකේ ඇති Storage Cleanup Button එක ඔබා Storage Cleanup එක සිදු කරගන්න. Settings, Premium Details සහ WhatsApp Session ආරක්ෂිතව ඉතුරු වේ. මෙය අත්‍යවශ්‍ය පියවරකි. ⚠️",
   "endTime": "2026-12-25 3:00",
   "sections": [
+    
     {
-      "title": "🚨 Emergency Update",
-      "subtitle": "අනිවාර්යයෙන් Update කරගන්න ⚠️",
-      "image": "https://cloud.laksidu.site/tg/dl/4441/photo_10923.jpg",
-      "items": [
-        "🚨 හදිසි System Update එකක් නිකුත් කර ඇත",
-        "✅ සියලුම Users ලා අනිවාර්යයෙන් Bot එක Update කරගත යුතුය",
-        "⚠️ Update නොකර පැරණි Version එක භාවිතා කිරීමෙන් ගැටලු ඇති විය හැක",
-        "🔄 නව Version එකට Update කරගන්න"
-      ]
-    },
-    {
-      "title": "🧹 Storage Cleanup",
-      "subtitle": "Update කිරීමෙන් පසු අනිවාර්යයෙන් සිදු කරන්න",
+      "title": "🔐 Encrypted Settings Backup & Restore",
+      "subtitle": "Password protection සමඟ Settings සුරක්ෂිත කරන්න",
       "image": "https://cloud.laksidu.site/stream/si766qXPlN/file_00000000af10821181c49b6c37d436fb.png",
       "items": [
-        "✅ Bot එක Update කරගත් පසු Home එකට පිවිසෙන්න",
-        "🧹 Home එකේ ඇති Storage Cleanup Button එක ඔබන්න",
-        "⚡ Storage Cleanup එක සම්පූර්ණ කරගන්න",
-        "🔄 ඉන්පසු Bot එක නැවත භාවිතා කරන්න"
+        "📥 Settings පිටුවෙන් Encrypted Backup (.json) download කරගන්න පුළුවන්",
+        "📤 Backup file එක import කර Password එක දී Settings Restore කරගන්න පුළුවන්",
+        "🛡️ AES-256-GCM encryption සමඟ Web settings පමණක් backup වේ",
+        "🚫 API keys සහ API URLs backup file එකට ඇතුළත් නොවේ"
       ]
     }
   ]
