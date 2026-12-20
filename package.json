@@ -1,63 +1,37 @@
+
 {
-  "Update": false,
-  "version": "v3.9.8",
-  "displayNumber": "3.9.8",
+  "Update": true,
+  "version": "v3.9.9",
+  "displayNumber": "3.9.9",
   "brandName": "𝗟ᴀᴋɪyᴀ 𝗕ᴏᴛ",
   "size": "140 kb",
-  "releaseDate": "2026-12-18",
-  "title": "System  Update",
-  "subtitle": "Anime & VivaMax Groups, Movie Auto Split සහ Dark Mode දැන් live",
+  "releaseDate": "2026-12-20",
+  "title": "🚨 Emergency Update",
+  "subtitle": "අනිවාර්ය System Update එකක් | Storage Cleanup Required ⚠️",
   "image": "https://cloud.laksidu.site/stream/giHqXCN58B/Video.mp4",
-  "message": "System update එකක් සිදුවෙමින් පවතී. කරුණාකර ටික වේලාවකින් නැවත උත්සාහ කරන්න.",
-  "endTime": "2026-12-03 3:00",
+  "message": "🚨 Emergency Update එකක් නිකුත් කර ඇත! කරුණාකර Bot එක අනිවාර්යයෙන්ම Update කරගන්න. Update කිරීමෙන් පසු Home එකේ ඇති Storage Cleanup Button එක ඔබා Storage Cleanup එක සිදු කරගන්න. මෙය අත්‍යවශ්‍ය පියවරකි. ⚠️",
+  "endTime": "2026-12-25 3:00",
   "sections": [
     {
-      "title": "🎌 Anime & VivaMax Groups",
-      "subtitle": "වෙනම Group Add කිරීමේ හැකියාව ➕",
+      "title": "🚨 Emergency Update",
+      "subtitle": "අනිවාර්යයෙන් Update කරගන්න ⚠️",
       "image": "https://cloud.laksidu.site/tg/dl/4441/photo_10923.jpg",
       "items": [
-        "✅ Anime සඳහා වෙනම Group එකතු කිරීමේ හැකියාව එකතු කරන ලදී",
-        "✅ VivaMax සඳහා වෙනම Group එකතු කිරීමේ හැකියාව එකතු කරන ලදී",
-        "✅ Web Panel එකේ තිබූ UI Bug එක Fix කරන ලදී"
+        "🚨 හදිසි System Update එකක් නිකුත් කර ඇත",
+        "✅ සියලුම Users ලා අනිවාර්යයෙන් Bot එක Update කරගත යුතුය",
+        "⚠️ Update නොකර පැරණි Version එක භාවිතා කිරීමෙන් ගැටලු ඇති විය හැක",
+        "🔄 නව Version එකට Update කරගන්න"
       ]
     },
     {
-      "title": "🎬 Movie Auto Split & Manual Split",
-      "subtitle": "2GB+ Movies දැන් පහසුවෙන් ✂️",
-      "image": "https://cloud.laksidu.site/tg/dl/4441/photo_10923.jpg",
-      "items": [
-        "✅ 2GB+ Movie සඳහා Zara මගින් Size එක Auto Detect කර අවශ්‍ය Part ගණනට බෙදා Upload කරයි",
-        "✅ අවශ්‍ය නම් Manual Split එකත් කළ හැක",
-        "✅ Part මාරු වීම වැළැක්වීමට Part Number එක සඳහන් කර ඇත",
-        "✅ සෑම Part එකකම මුලින් 10s Preview එකක් ආරම්භ වේ"
-      ]
-    },
-    {
-      "title": "🖼️ HD & 4K Movie Poster",
-      "subtitle": "AI Upscale සමඟ උසස් Quality 🔥",
-      "image": "https://cloud.laksidu.site/tg/dl/4441/photo_10923.jpg",
-      "items": [
-        "✅ Details Card එකේ Movie Image එක HD සහ 4K Quality දක්වා Upscale කර Upload කරයි",
-        "✅ Zara, Remini සහ DeepSeek AI Agent මගින් Upscale කරනු ලැබේ",
-        "✅ වඩා පැහැදිලි, උසස් Quality Image එකක් ලබා ගත හැක"
-      ]
-    },
-    {
-      "title": "🌙 Dark Mode",
-      "subtitle": "ඇසට පහසු Design එකක් 👀",
+      "title": "🧹 Storage Cleanup",
+      "subtitle": "Update කිරීමෙන් පසු අනිවාර්යයෙන් සිදු කරන්න",
       "image": "https://cloud.laksidu.site/stream/si766qXPlN/file_00000000af10821181c49b6c37d436fb.png",
       "items": [
-        "✅ ඇසට පහසු වන ලෙස Web Panel එක Dark Mode එකට පත් කර ඇත",
-        "✅ Design වෙනස්කම් පමණයි, Bot එකේ වැඩ කරන විදිහට බලපෑමක් නැත"
-      ]
-    },
-    {
-      "title": "🔐 Security",
-      "subtitle": "Admin Verify තවමත් අවශ්‍යයි 🛡️",
-      "image": "https://cloud.laksidu.site/tg/dl/4441/photo_10923.jpg",
-      "items": [
-        "✅ Admin Key Verify කිරීම තවමත් අවශ්‍යයි",
-        "✅ TV Show Send වල වෙනසක් නැත"
+        "✅ Bot එක Update කරගත් පසු Home එකට පිවිසෙන්න",
+        "🧹 Home එකේ ඇති Storage Cleanup Button එක ඔබන්න",
+        "⚡ Storage Cleanup එක සම්පූර්ණ කරගන්න",
+        "🔄 ඉන්පසු Bot එක නැවත භාවිතා කරන්න"
       ]
     }
   ]
