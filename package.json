@@ -1,26 +1,35 @@
 {
   "Update": false,
-  "version": "v3.9.9.1",
-  "displayNumber": "3.9.9.1",
+  "version": "v4.0.0",
+  "displayNumber": "4.0.0",
   "brandName": "𝗟ᴀᴋɪyᴀ 𝗕ᴏᴛ",
-  "size": "14 kb",
-  "releaseDate": "2026-12-20",
-  "title": "🚨 Emergency Update",
-  "subtitle": "Storage Cleanup + Encrypted Settings Backup & Restore ⚠️",
+  "size": "18 kb",
+  "releaseDate": "2026-12-21",
+  "title": "🛡️ Smart Warning Update",
+  "subtitle": "Request Group Warning Cooldown + 24h Auto-Suspend ⚡",
   "image": "https://cloud.laksidu.site/stream/giHqXCN58B/Video.mp4",
-  "message": "🚨 Emergency Update එකක් නිකුත් කර ඇත! කරුණාකර Bot එක අනිවාර්යයෙන්ම Update කරගන්න. Update කිරීමෙන් පසු Home එකේ ඇති Storage Cleanup Button එක ඔබා Storage Cleanup එක සිදු කරගන්න. Settings, Premium Details සහ WhatsApp Session ආරක්ෂිතව ඉතුරු වේ. මෙය අත්‍යවශ්‍ය පියවරකි. ⚠️",
+  "message": "🛡️ නව Bot Update එකක් නිකුත් කර ඇත! Request Group (Normal & VIP) වල Warning පණිවිඩ Spam වීම වැළැක්වීමට පැය 24කට 1 Warning නීතිය සහ 5 වැනි වරදේදී පැය 24ක Auto-Suspend පද්ධතිය එක් කර ඇත. කරුණාකර Bot එක Update කරගන්න. ⚡",
   "endTime": "2026-12-25 3:00",
   "sections": [
-    
     {
-      "title": "🔐 Encrypted Settings Backup & Restore",
-      "subtitle": "Password protection සමඟ Settings සුරක්ෂිත කරන්න",
+      "title": "⚠️ Smart Warning Cooldown",
+      "subtitle": "පැය 24ක් තුළ එකම වරදට 1 Warning පණිවිඩයක් පමණි",
+      "image": "https://cloud.laksidu.site/tg/dl/4441/photo_10923.jpg",
+      "items": [
+        "📩 අනුන්ගේ Search වලට Reply කිරීම ඇතුළු සියලුම Request Group warnings සඳහා ක්‍රියාත්මක වේ",
+        "🔕 පළමු Warning එකෙන් පසු 2-4 වතාවන්හිදී අමතර Warning පණිවිඩ යවා Group එක Spam නොවේ",
+        "🧹 Links, Media, Bad Words, Spam සහ Commands delete කිරීම සාමාන්‍ය පරිදි සිදු වේ",
+        "👑 Group Admins ලාට මෙම සීමාවන් බල නොපායි"
+      ]
+    },
+    {
+      "title": "⛔ 24h Auto-Suspend System",
+      "subtitle": "එකම වරද 5 වතාවක් කළහොත් ස්වයංක්‍රීය Suspend",
       "image": "https://cloud.laksidu.site/stream/si766qXPlN/file_00000000af10821181c49b6c37d436fb.png",
       "items": [
-        "📥 Settings පිටුවෙන් Encrypted Backup (.json) download කරගන්න පුළුවන්",
-        "📤 Backup file එක import කර Password එක දී Settings Restore කරගන්න පුළුවන්",
-        "🛡️ AES-256-GCM encryption සමඟ Web settings පමණක් backup වේ",
-        "🚫 API keys සහ API URLs backup file එකට ඇතුළත් නොවේ"
+        "🚫 පැය 24ක් තුළ එකම වරද 5 වතාවක් කළහොත් User පැය 24කට Request Group වලින් Auto-Suspend වේ",
+        "🏷️ Dashboard එකේ Auto-Suspended users ලා පැහැදිලිව පෙන්වයි",
+        "🔓 Admin විසින් Unblock කළ විට Warning count එක ස්වයංක්‍රීයව Reset වේ"
       ]
     }
   ]
